@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV EPA 40 CFR 211 NRR Labels — 100 Hearing Protector SKUs Offline CMYK PDF</title>
+  <meta name="description" content="Validate up to 100 hearing protector SKUs offline against US EPA 40 CFR Part 211 Subpart B attenuation, multi-position worst-case, and tag-mode rules. Export Native DeviceCMYK US Letter proofs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nrrlabel.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV EPA 40 CFR 211 NRR Labels — 100 Hearing Protector SKUs Offline CMYK PDF">
+  <meta property="og:description" content="Validate up to 100 hearing protector SKUs offline against US EPA 40 CFR Part 211 Subpart B attenuation, multi-position worst-case, and tag-mode rules. Export Native DeviceCMYK US Letter proofs.">
+  <meta property="og:url" content="https://nrrlabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://nrrlabel.deepfundai.com/assets/og-nrrlabel.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV EPA 40 CFR 211 NRR Labels — 100 Hearing Protector SKUs Offline CMYK PDF">
+  <meta name="twitter:description" content="Validate up to 100 hearing protector SKUs offline against US EPA 40 CFR Part 211 Subpart B attenuation, multi-position worst-case, and tag-mode rules. Export Native DeviceCMYK US Letter proofs.">
+  <meta name="twitter:image" content="https://nrrlabel.deepfundai.com/assets/og-nrrlabel.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/nrrlabel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">NRR</span>
+        <div>
+          <span class="brand-title">NRRLabel Local</span>
+          <span class="brand-sub">US EPA 40 CFR Part 211 Hearing Protector NRR Calculator &amp; DeviceCMYK Prepress</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary"><a class="nav-pill" href="../">40 CFR 211 Workbench</a><a class="nav-pill active" href="../batch-csv/">Batch CSV (100 SKUs)</a><a class="nav-pill" href="../cfr-211-guide/">CFR 211 Guide</a></nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Not affiliated with or endorsed by the U.S. Environmental Protection Agency (EPA). Implements public-domain 40 CFR Part 211 Subpart A & B math and layout locally in your browser — does NOT replace ANSI S3.19-1974 accredited acoustic laboratory testing or §§ 211.210 / 211.212 compliance verification.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>Batch CSV 40 CFR Part 211 NRR Validator &amp; DeviceCMYK Proof Exporter</h1>
+    <p>Validate up to 100 hearing protector SKUs offline. Blank mandatory cells trigger MISSING_REQUIRED_FIELD (zero silent defaults), and shared manufacturer/lot headers preserve per-row packaging modes and errors.</p>
+  </div>
+  <div class="badge-row">
+    <span class="badge ok">Up to 100 SKUs</span>
+    <span class="badge">Zero Silent Defaults</span>
+    <span class="badge">Multi-Page CMYK PDF</span>
+  </div>
+</section>
+
+<div class="grid-main">
+  <div>
+    <section class="card">
+      <h2 class="card-title">1. CSV Input &amp; Shared Optional Overrides</h2>
+      <div class="form-grid">
+        <label class="field">Shared Manufacturer Name <input id="b-mfr-name" type="text" placeholder="Optional override when checked"></label>
+        <label class="field">Shared City, State <input id="b-mfr-city" type="text" placeholder="e.g., Columbus, OH"></label>
+        <label class="field">Shared Production Month/Year or Lot <input id="b-prod-date" type="text" placeholder="e.g., 12/2026 (Lot B12)"></label>
+        <div class="field" style="justify-content:center;">
+          <label class="check-label"><input id="b-override-mfr" type="checkbox"> Override Row Manufacturer &amp; City/State</label>
+          <label class="check-label"><input id="b-override-prod" type="checkbox"> Override Row Production Date/Lot</label>
+        </div>
+      </div>
+
+      <label class="field mt-10">Paste CSV Rows (Header + 1 to 100 SKUs)
+        <textarea id="csv-input" class="csv-box"></textarea>
+      </label>
+
+      <div class="chip-group mt-10">
+        <button type="button" id="btn-parse-csv" class="btn btn-primary">Validate &amp; Parse CSV</button>
+        <button type="button" id="btn-sample-csv" class="btn">Load 6-SKU Sample</button>
+        <button type="button" id="btn-download-sample" class="btn">Download Sample CSV</button>
+        <label class="btn file-btn">Upload CSV File<input id="input-csv-file" type="file" accept=".csv,text/csv"></label>
+      </div>
+      <div id="batch-status" class="status-line mt-8 hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. SKU Compliance Matrix <span id="batch-summary" class="badge-row"></span></h2>
+      <div class="chip-group" style="margin-bottom:10px;">
+        <button type="button" id="btn-batch-pdf" class="btn btn-dark">Export Ready SKUs — Multi-Page US Letter CMYK PDF</button>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>#</th><th>SKU</th><th>Model</th><th>NRR</th><th>Gate</th><th>Details / Errors</th><th>Action</th></tr></thead>
+          <tbody id="batch-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div class="sticky-col">
+    <section class="card">
+      <h2 class="card-title">Selected SKU Proof Preview</h2>
+      <div class="chip-group" style="margin-bottom:8px;">
+        <button type="button" class="chip active" data-batch-tab="primary">Primary Label</button>
+        <button type="button" class="chip" data-batch-tab="secondary">Supporting Card</button>
+      </div>
+      <div id="batch-preview-stage"></div>
+      <div class="export-grid mt-10">
+        <button type="button" id="btn-row-pdf" class="btn btn-primary">Download Row 1:1 Primary PDF</button>
+        <button type="button" id="btn-row-svg" class="btn">Download Row Primary SVG</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>NRRLabel Local v1.0.1</strong> · 100% Browser-Local Zero-Upload Prepress (Zero Cookies, Strict CSP) · Native DeviceCMYK Vector PDF (1:1 Primary Label + § 211.204-4 Supporting Card + US Letter Proof), Vector SVG &amp; 300 DPI PNG</div>
+    <div class="footer-disclaimer">Regulatory Boundary Notice: Implements public-domain eCFR 40 CFR Part 211 Subpart A (§§ 211.104–211.106) &amp; Subpart B (§§ 211.204-1 to 211.207). Manufacturers and importers remain solely responsible for ANSI S3.19-1974 accredited laboratory testing, product/test-to-test variability under § 211.211(b), and compliance audit obligations under § 211.212.</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs"></script>
+</body>
+</html>

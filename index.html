@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>NRRLabel Local | US EPA 40 CFR Part 211 Hearing Protector NRR Calculator &amp; CMYK PDF</title>
+  <meta name="description" content="Free 100% offline US EPA 40 CFR Part 211 Subpart B hearing protector Noise Reduction Rating (NRR) calculator and prepress tool. Exact § 211.207 9-frequency math, Figure 1 label + vector EPA emblem, § 211.204-4 supporting card, Native DeviceCMYK PDF &amp; 300 DPI PNG.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nrrlabel.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NRRLabel Local | US EPA 40 CFR Part 211 Hearing Protector NRR Calculator &amp; CMYK PDF">
+  <meta property="og:description" content="Free 100% offline US EPA 40 CFR Part 211 Subpart B hearing protector Noise Reduction Rating (NRR) calculator and prepress tool. Exact § 211.207 9-frequency math, Figure 1 label + vector EPA emblem, § 211.204-4 supporting card, Native DeviceCMYK PDF &amp; 300 DPI PNG.">
+  <meta property="og:url" content="https://nrrlabel.deepfundai.com/">
+  <meta property="og:image" content="https://nrrlabel.deepfundai.com/assets/og-nrrlabel.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NRRLabel Local | US EPA 40 CFR Part 211 Hearing Protector NRR Calculator &amp; CMYK PDF">
+  <meta name="twitter:description" content="Free 100% offline US EPA 40 CFR Part 211 Subpart B hearing protector Noise Reduction Rating (NRR) calculator and prepress tool. Exact § 211.207 9-frequency math, Figure 1 label + vector EPA emblem, § 211.204-4 supporting card, Native DeviceCMYK PDF &amp; 300 DPI PNG.">
+  <meta name="twitter:image" content="https://nrrlabel.deepfundai.com/assets/og-nrrlabel.png">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./css/nrrlabel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">NRR</span>
+        <div>
+          <span class="brand-title">NRRLabel Local</span>
+          <span class="brand-sub">US EPA 40 CFR Part 211 Hearing Protector NRR Calculator &amp; DeviceCMYK Prepress</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary"><a class="nav-pill active" href="./">40 CFR 211 Workbench</a><a class="nav-pill" href="./batch-csv/">Batch CSV (100 SKUs)</a><a class="nav-pill" href="./cfr-211-guide/">CFR 211 Guide</a></nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Not affiliated with or endorsed by the U.S. Environmental Protection Agency (EPA). Implements public-domain 40 CFR Part 211 Subpart A & B math and layout locally in your browser — does NOT replace ANSI S3.19-1974 accredited acoustic laboratory testing or §§ 211.210 / 211.212 compliance verification.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>US EPA 40 CFR Part 211 Hearing Protector NRR Prepress Workbench</h1>
+    <p>Exact § 211.207 9-frequency NRR calculation (107.9 dB constant, 3.0 dB spectral uncertainty, statutory half-down .5 rounding), faithful Figure 1 primary label + vector U.S. EPA flower emblem, § 211.204-4 supporting card, and Native DeviceCMYK PDF exports — 100% offline.</p>
+  </div>
+  <div class="badge-row">
+    <span class="badge ok">Free Local Preview</span>
+    <span class="badge">Zero Upload · CSP Locked</span>
+    <span class="badge">DeviceCMYK · 300 DPI</span>
+  </div>
+</section>
+
+<div class="grid-main">
+  <div>
+    <section class="card">
+      <h2 class="card-title">1. Quick Regulatory Presets <span class="muted-txt">6 Validated Hearing Protector Scenarios</span></h2>
+      <div id="preset-chips" class="chip-group"></div>
+    </section>
+
+    <form id="workbench-form" autocomplete="off">
+      <section class="card">
+        <h2 class="card-title">2. Product &amp; Manufacturer Identification <span class="muted-txt">§§ 211.104(d)–(e) &amp; 211.204-4(c)</span></h2>
+        <div class="form-grid">
+          <label class="field">SKU / Reference ID <input id="f-sku" type="text"></label>
+          <label class="field">Device Category (§ 211.203)
+            <select id="f-device-type">
+              <option value="ear_insert">Ear Insert (Foam / Reusable Plug)</option>
+              <option value="ear_muff">Ear Muff (Headband / Cap-Mount)</option>
+              <option value="ear_cap">Banded Ear Cap (Semi-Insert)</option>
+              <option value="custom_molded">Custom-Molded Device</option>
+            </select>
+          </label>
+          <label class="field">Manufacturer Company Name (Area D) <input id="f-mfr-name" type="text"></label>
+          <label class="field">Principal Office City, State (Area D) <input id="f-mfr-city" type="text"></label>
+          <label class="field">Model No. / Type ID (Area E) <input id="f-model" type="text"></label>
+          <label class="field">Production Month/Year or Lot Code (§ 211.204-4(c)) <input id="f-prod-date" type="text"></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">3. 9-Frequency Acoustic Data (§ 211.206 &amp; § 211.207) <span class="muted-txt">dB Mean &amp; SD</span></h2>
+        <div class="form-grid">
+          <label class="field">Laboratory Test Standard
+            <select id="f-test-std">
+              <option value="ANSI_S3_19_1974">ANSI STD S3.19-1974 (Primary Required)</option>
+              <option value="ANSI_Z24_22_1957">ANSI STD Z24.22-1957 (Legacy Disclosure § 211.206-2)</option>
+            </select>
+          </label>
+          <label class="field">Optional Voluntary Lower Labeled NRR (Integer &lt;= Computed)
+            <input id="f-labeled-nrr" type="text" inputmode="numeric" placeholder="Leave blank to use computed NRR">
+          </label>
+        </div>
+        <div class="freq-table-wrap mt-8">
+          <table class="freq-table">
+            <thead><tr><th>Metric</th><th>125 Hz</th><th>250 Hz</th><th>500 Hz</th><th>1000 Hz</th><th>2000 Hz</th><th>3150 Hz</th><th>4000 Hz</th><th>6300 Hz</th><th>8000 Hz</th></tr></thead>
+            <tbody>
+              <tr><th>Mean (dB)</th><td><input id="f-att-125" type="text" inputmode="decimal" aria-label="Mean Attenuation 125 Hz"></td><td><input id="f-att-250" type="text" inputmode="decimal" aria-label="Mean Attenuation 250 Hz"></td><td><input id="f-att-500" type="text" inputmode="decimal" aria-label="Mean Attenuation 500 Hz"></td><td><input id="f-att-1000" type="text" inputmode="decimal" aria-label="Mean Attenuation 1000 Hz"></td><td><input id="f-att-2000" type="text" inputmode="decimal" aria-label="Mean Attenuation 2000 Hz"></td><td><input id="f-att-3150" type="text" inputmode="decimal" aria-label="Mean Attenuation 3150 Hz"></td><td><input id="f-att-4000" type="text" inputmode="decimal" aria-label="Mean Attenuation 4000 Hz"></td><td><input id="f-att-6300" type="text" inputmode="decimal" aria-label="Mean Attenuation 6300 Hz"></td><td><input id="f-att-8000" type="text" inputmode="decimal" aria-label="Mean Attenuation 8000 Hz"></td></tr>
+              <tr><th>Std. Dev.</th><td><input id="f-sd-125" type="text" inputmode="decimal" aria-label="Standard Deviation 125 Hz"></td><td><input id="f-sd-250" type="text" inputmode="decimal" aria-label="Standard Deviation 250 Hz"></td><td><input id="f-sd-500" type="text" inputmode="decimal" aria-label="Standard Deviation 500 Hz"></td><td><input id="f-sd-1000" type="text" inputmode="decimal" aria-label="Standard Deviation 1000 Hz"></td><td><input id="f-sd-2000" type="text" inputmode="decimal" aria-label="Standard Deviation 2000 Hz"></td><td><input id="f-sd-3150" type="text" inputmode="decimal" aria-label="Standard Deviation 3150 Hz"></td><td><input id="f-sd-4000" type="text" inputmode="decimal" aria-label="Standard Deviation 4000 Hz"></td><td><input id="f-sd-6300" type="text" inputmode="decimal" aria-label="Standard Deviation 6300 Hz"></td><td><input id="f-sd-8000" type="text" inputmode="decimal" aria-label="Standard Deviation 8000 Hz"></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="mt-10">
+          <label class="check-label"><input id="f-multipos" type="checkbox"> Multi-Position Headband Earmuff (§ 211.204-1(b)(2) Worst-Case Gate)</label>
+        </div>
+        <div id="multipos-fields" class="form-grid mt-8 hidden">
+          <label class="field span-full">Primary (Worst-Case) Position Shown at Top of Area B <input id="f-worst-pos" type="text" placeholder="e.g., Under-the-Chin"></label>
+          <label class="field">Higher Position #1 Name <input id="f-alt1-name" type="text" placeholder="e.g., Over-the-Head"></label>
+          <label class="field">Higher Position #1 NRR (dB) <input id="f-alt1-nrr" type="text" inputmode="numeric"></label>
+          <label class="field">Higher Position #2 Name (Optional) <input id="f-alt2-name" type="text" placeholder="e.g., Behind-the-Head"></label>
+          <label class="field">Higher Position #2 NRR (dB) <input id="f-alt2-nrr" type="text" inputmode="numeric"></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">4. Size, Packaging Mode &amp; CMYK Contrast <span class="muted-txt">§§ 211.106 &amp; 211.204-2/3</span></h2>
+        <div class="form-grid">
+          <label class="field">Packaging / Affixment Mode (§ 211.204-3)
+            <select id="f-format-mode">
+              <option value="package_panel">Primary Package Panel (&gt; 50x38 mm)</option>
+              <option value="tag">Hang Tag (Mandatory if Panel &lt;= 50x38 mm)</option>
+              <option value="dispenser">Bulk Refill Dispenser Box</option>
+            </select>
+          </label>
+          <label class="field">Primary Label Size Preset (Min 50.0 x 38.0 mm)
+            <select id="f-size-preset">
+              <option value="50x38">50.0 x 38.0 mm (Statutory Min · 1.97&quot; x 1.50&quot;)</option>
+              <option value="60x45.6">60.0 x 45.6 mm (1.2x Retail Pack)</option>
+              <option value="76.2x57.9">76.2 x 57.9 mm (3.0&quot; x 2.28&quot; Earmuff Box)</option>
+              <option value="100x76">100.0 x 76.0 mm (2.0x Bulk Dispenser)</option>
+              <option value="custom">Custom Dimensions (&gt;= 50.0 x 38.0 mm)</option>
+            </select>
+          </label>
+          <label class="field">Retail Package Panel Width (mm) <input id="f-panel-w" type="text" inputmode="decimal"></label>
+          <label class="field">Retail Package Panel Height (mm) <input id="f-panel-h" type="text" inputmode="decimal"></label>
+        </div>
+        <div id="custom-size-fields" class="form-grid mt-8 hidden">
+          <label class="field">Custom Label Width (mm, &gt;= 50.0) <input id="f-width-mm" type="text" inputmode="decimal"></label>
+          <label class="field">Custom Label Height (mm, &gt;= 38.0) <input id="f-height-mm" type="text" inputmode="decimal"></label>
+        </div>
+        <div class="form-grid mt-8">
+          <label class="field">DeviceCMYK Ink Palette (§ 211.106(a))
+            <select id="f-palette">
+              <option value="classic_bw">Classic Black on White (K100 / Paper)</option>
+              <option value="safety_yellow">High-Vis Black on Safety Yellow (K100 / Y100)</option>
+              <option value="high_vis_orange">Black on Amber Gold (K100 / M28 Y100)</option>
+              <option value="custom_cmyk">Custom DeviceCMYK (&gt;= 4.5:1 Contrast)</option>
+            </select>
+          </label>
+          <div class="field" style="justify-content:flex-end;">
+            <label class="check-label"><input id="f-tag-hole" type="checkbox"> Include Die-Cut Hang-Hole Tab (Tag Mode)</label>
+          </div>
+        </div>
+        <div id="custom-cmyk-fields" class="mt-8 hidden">
+          <div class="muted-txt">Foreground Ink C / M / Y / K (%)</div>
+          <div class="form-grid-4">
+            <label class="field">FG C <input id="f-fg-c" type="text" inputmode="decimal"></label>
+            <label class="field">FG M <input id="f-fg-m" type="text" inputmode="decimal"></label>
+            <label class="field">FG Y <input id="f-fg-y" type="text" inputmode="decimal"></label>
+            <label class="field">FG K <input id="f-fg-k" type="text" inputmode="decimal"></label>
+          </div>
+          <div class="muted-txt mt-8">Background Fill C / M / Y / K (%)</div>
+          <div class="form-grid-4">
+            <label class="field">BG C <input id="f-bg-c" type="text" inputmode="decimal"></label>
+            <label class="field">BG M <input id="f-bg-m" type="text" inputmode="decimal"></label>
+            <label class="field">BG Y <input id="f-bg-y" type="text" inputmode="decimal"></label>
+            <label class="field">BG K <input id="f-bg-k" type="text" inputmode="decimal"></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">5. Proper Insertion / Placement Instructions <span class="muted-txt">§ 211.204-4(e)</span></h2>
+        <label class="field">Device-Specific Fitting Instructions (WinAnsi only, max 340 chars)
+          <textarea id="f-instructions" rows="3"></textarea>
+        </label>
+      </section>
+    </form>
+  </div>
+
+  <div class="sticky-col">
+    <section class="card">
+      <h2 class="card-title">Live Prepress Proof <span id="gate-badge" class="badge ok">READY</span></h2>
+      <div class="kpi-strip">
+        <div class="kpi-box"><span>§ 211.207 Computed NRR</span><strong id="kpi-computed">—</strong></div>
+        <div class="kpi-box"><span>Labeled NRR &amp; 92 dBA Example</span><strong id="kpi-labeled">—</strong></div>
+        <div class="kpi-box"><span>Step 8 / Step 9 Equation</span><strong id="kpi-step8">—</strong></div>
+        <div class="kpi-box"><span>Trim Size &amp; Contrast</span><strong id="kpi-size">—</strong></div>
+      </div>
+
+      <div class="chip-group" style="margin-bottom:8px;">
+        <button type="button" class="chip active" data-preview-tab="primary">Primary Label (Fig. 1)</button>
+        <button type="button" class="chip" data-preview-tab="secondary">Supporting Card (§ 211.204-4)</button>
+      </div>
+      <div id="preview-stage"></div>
+
+      <div class="export-grid mt-10">
+        <button type="button" id="btn-pdf-primary" class="btn btn-primary">1:1 Primary Label CMYK PDF</button>
+        <button type="button" id="btn-pdf-secondary" class="btn btn-dark">Supporting Card CMYK PDF</button>
+        <button type="button" id="btn-pdf-letter" class="btn btn-dark span-full">US Letter Prepress Proof CMYK PDF (1:1 + Ruler + Step 1–9)</button>
+        <button type="button" id="btn-svg-primary" class="btn">Primary Vector SVG</button>
+        <button type="button" id="btn-svg-secondary" class="btn">Supporting Card SVG</button>
+        <button type="button" id="btn-png-300" class="btn">Primary 300 DPI PNG</button>
+        <button type="button" id="btn-export-json" class="btn">Save JSON Preset</button>
+        <label class="btn file-btn span-full">Import JSON Preset<input id="input-import-json" type="file" accept=".json,application/json"></label>
+      </div>
+      <div id="export-status" class="status-line mt-8 hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">Compliance Audit &amp; § 211.207 7-Band Breakdown</h2>
+      <div id="compliance-alerts"></div>
+      <div class="table-wrap mt-10">
+        <table class="data-table">
+          <thead><tr><th>Band</th><th>Step 5 A</th><th>Step 6 M</th><th>Step 7 2SD</th><th>M - 2SD</th><th>Step 8 L_i</th></tr></thead>
+          <tbody id="audit-7band-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="card enterprise-card" aria-labelledby="enterprise-oem-heading">
+  <h2 id="enterprise-oem-heading" class="card-title">
+    Enterprise / OEM &gt;100-SKU &amp; Custom CFR Prepress
+    <span class="badge ok">Free Local Preview · No Account Required</span>
+  </h2>
+  <div class="enterprise-grid">
+    <div class="enterprise-pane">
+      <h3>Free Browser-Local Edition (Included Here)</h3>
+      <ul class="enterprise-list">
+        <li>Single-SKU US EPA 40 CFR Part 211 workbench &amp; exact § 211.207 9-frequency NRR math</li>
+        <li>Offline Batch CSV validator &amp; multi-page US Letter proof exporter (up to 100 SKUs per run)</li>
+        <li>Native DeviceCMYK PDF (1:1 Primary + § 211.204-4 Card + Proof), Vector SVG &amp; 300 DPI PNG</li>
+        <li>100% client-side zero-upload architecture (<span class="inline-code">CSP connect-src 'none'</span>)</li>
+      </ul>
+    </div>
+    <div class="enterprise-pane enterprise-pane-oem">
+      <h3>Enterprise / OEM &amp; Print-Shop Workflows (&gt;100 SKUs)</h3>
+      <ul class="enterprise-list">
+        <li>High-volume &gt;100-SKU ERP/PLM batch automation &amp; headless CLI DeviceCMYK PDF pipelines</li>
+        <li>Custom roll-label die-cut imposition, spot-ink/varnish layers &amp; OEM private-label specs</li>
+        <li>Air-gapped on-premise packaging studio bundles across multiple US/EU CFR label standards</li>
+        <li>Direct engineering scoping without online self-serve checkout (<span class="inline-code">salesEnabled: false</span>)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="chip-group mt-10">
+    <a class="btn btn-primary" href="./batch-csv/">Run Free 100-SKU Offline Batch CSV</a>
+    <a class="btn btn-dark" href="mailto:support@deepfundai.com?subject=NRRLabel%20Local%20Enterprise%20%2F%20OEM%20%3E100-SKU%20Custom%20CFR%20Prepress">Contact OEM Prepress Team (support@deepfundai.com)</a>
+  </div>
+  <p class="muted-txt mt-8">No payment links, subscriptions, or cloud uploads are active on this tool. All single-SKU and &lt;=100-SKU local prepress exports remain completely free.</p>
+</section>
+
+<section class="card suite-card" aria-labelledby="prepress-suite-heading">
+  <h2 id="prepress-suite-heading" class="card-title">
+    DeepFundAI Local Compliance Prepress Suite
+    <span class="muted-txt">Companion 100% Offline Regulatory Label Tools</span>
+  </h2>
+  <div class="suite-grid">
+    <a class="suite-item" href="https://hazlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>HazLabel Local</strong>
+        <span class="suite-reg">US OSHA HazCom 2024 · 29 CFR 1910.1200</span>
+      </div>
+      <p>GHS small-container hazard labels, pictograms &amp; offline batch CSV DeviceCMYK PDFs.</p>
+      <span class="suite-link-hint">hazlabel.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://fifra25b.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>FIFRA25b Local</strong>
+        <span class="suite-reg">US EPA · 40 CFR 152.25(f)</span>
+      </div>
+      <p>Minimum-risk pesticide active/inert ingredient compliance audit &amp; print-ready CMYK labels.</p>
+      <span class="suite-link-hint">fifra25b.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://clplabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>CLPLabel Local</strong>
+        <span class="suite-reg">EU CLP · Reg. (EC) 1272/2008</span>
+      </div>
+      <p>European chemical hazard labels, UFI Base-31 validation &amp; offline DeviceCMYK prepress.</p>
+      <span class="suite-link-hint">clplabel.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://druglabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>DrugLabel Local</strong>
+        <span class="suite-reg">US FDA · 21 CFR 201.66</span>
+      </div>
+      <p>OTC Drug Facts statutory hairline grids, typography gates &amp; print-ready CMYK PDFs.</p>
+      <span class="suite-link-hint">druglabel.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://kwhlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>KwhLabel Local</strong>
+        <span class="suite-reg">US FTC · 16 CFR Part 305</span>
+      </div>
+      <p>EnergyGuide &amp; Lighting Facts yellow/black CMYK vector labels &amp; batch CSV proof sheets.</p>
+      <span class="suite-link-hint">kwhlabel.deepfundai.com &#8599;</span>
+    </a>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>NRRLabel Local v1.0.1</strong> · 100% Browser-Local Zero-Upload Prepress (Zero Cookies, Strict CSP) · Native DeviceCMYK Vector PDF (1:1 Primary Label + § 211.204-4 Supporting Card + US Letter Proof), Vector SVG &amp; 300 DPI PNG</div>
+    <div class="footer-disclaimer">Regulatory Boundary Notice: Implements public-domain eCFR 40 CFR Part 211 Subpart A (§§ 211.104–211.106) &amp; Subpart B (§§ 211.204-1 to 211.207). Manufacturers and importers remain solely responsible for ANSI S3.19-1974 accredited laboratory testing, product/test-to-test variability under § 211.211(b), and compliance audit obligations under § 211.212.</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs"></script>
+</body>
+</html>

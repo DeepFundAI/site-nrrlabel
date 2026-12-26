@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>US EPA 40 CFR Part 211 Reference Guide — § 211.207 NRR Math &amp; § 211.204-2/4 Labels</title>
+  <meta name="description" content="Public-domain prepress reference guide for US EPA 40 CFR Part 211 Subparts A &amp; B: exact 9-frequency to 7-band NRR calculation, Figure 1 proportional typography, small-panel tags, and § 211.204-4 supporting information.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nrrlabel.deepfundai.com/cfr-211-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="US EPA 40 CFR Part 211 Reference Guide — § 211.207 NRR Math &amp; § 211.204-2/4 Labels">
+  <meta property="og:description" content="Public-domain prepress reference guide for US EPA 40 CFR Part 211 Subparts A &amp; B: exact 9-frequency to 7-band NRR calculation, Figure 1 proportional typography, small-panel tags, and § 211.204-4 supporting information.">
+  <meta property="og:url" content="https://nrrlabel.deepfundai.com/cfr-211-guide/">
+  <meta property="og:image" content="https://nrrlabel.deepfundai.com/assets/og-nrrlabel.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="US EPA 40 CFR Part 211 Reference Guide — § 211.207 NRR Math &amp; § 211.204-2/4 Labels">
+  <meta name="twitter:description" content="Public-domain prepress reference guide for US EPA 40 CFR Part 211 Subparts A &amp; B: exact 9-frequency to 7-band NRR calculation, Figure 1 proportional typography, small-panel tags, and § 211.204-4 supporting information.">
+  <meta name="twitter:image" content="https://nrrlabel.deepfundai.com/assets/og-nrrlabel.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/nrrlabel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">NRR</span>
+        <div>
+          <span class="brand-title">NRRLabel Local</span>
+          <span class="brand-sub">US EPA 40 CFR Part 211 Hearing Protector NRR Calculator &amp; DeviceCMYK Prepress</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary"><a class="nav-pill" href="../">40 CFR 211 Workbench</a><a class="nav-pill" href="../batch-csv/">Batch CSV (100 SKUs)</a><a class="nav-pill active" href="../cfr-211-guide/">CFR 211 Guide</a></nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Not affiliated with or endorsed by the U.S. Environmental Protection Agency (EPA). Implements public-domain 40 CFR Part 211 Subpart A & B math and layout locally in your browser — does NOT replace ANSI S3.19-1974 accredited acoustic laboratory testing or §§ 211.210 / 211.212 compliance verification.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>US EPA 40 CFR Part 211 Subpart A &amp; B — Technical Prepress Reference</h1>
+    <p>Public-domain regulatory summary for hearing protective device manufacturers, private-label PPE brands, and packaging print shops.</p>
+  </div>
+  <div class="badge-row">
+    <span class="badge">40 CFR §§ 211.104–106</span>
+    <span class="badge">40 CFR §§ 211.204–211.207</span>
+  </div>
+</section>
+
+<section class="card">
+  <h2 class="card-title">1. Exact § 211.207 Figure 2 Sample Computation (9 Frequencies -&gt; 7 Octave Bands)</h2>
+  <p class="muted-txt">Per 40 CFR § 211.207, 3150 &amp; 4000 Hz average into the 4000 Hz octave band (2&sigma; = SD<sub>3150</sub> + SD<sub>4000</sub>), and 6300 &amp; 8000 Hz average into 8000 Hz (2&sigma; = SD<sub>6300</sub> + SD<sub>8000</sub>). Step 3 constant is fixed at 107.9 dB, spectral uncertainty is 3.0 dB, and Step 9 values ending in <strong>.5 round DOWN</strong> to the next lower integer (e.g., 19.5 -&gt; 19).</p>
+  <div class="table-wrap mt-8">
+    <table class="data-table">
+      <thead><tr><th>Band (Hz)</th><th>Step 2 C-Wt</th><th>Step 3 C-Lvl</th><th>Step 4 A-Wt</th><th>Step 5 A-Lvl</th><th>Step 6 Mean</th><th>Step 7 2xSD</th><th>Step 8 Protected L_i</th></tr></thead>
+      <tbody id="guide-fig2-tbody"></tbody>
+    </table>
+  </div>
+  <div id="guide-fig2-summary" class="status-line mt-10"></div>
+</section>
+
+<section class="card">
+  <h2 class="card-title">2. Statutory Primary Label Ratios &amp; Supporting Information Checklist</h2>
+  <div class="guide-grid">
+    <div class="guide-card">
+      <h3>Minimum Size (§ 211.204-2(a))</h3>
+      <p>No smaller than <strong>5.0 cm x 3.8 cm</strong> (50.0 x 38.0 mm, approx. 2.0&quot; x 1.5&quot;). Larger labels must scale type sizes proportionally by s = min(W/50, H/38).</p>
+    </div>
+    <div class="guide-card">
+      <h3>Helvetica Medium Minimums (§ 211.204-2(b))</h3>
+      <p>At 50x38 mm: Area A &gt;= 8 pt, Area B Rating &gt;= 22 pt, DECIBELS &gt;= 5 pt, Area A-B &gt;= 4 pt, Area C &gt;= 4 pt, Areas D/E/F/H &gt;= 2 pt. All text Helvetica Medium/Bold.</p>
+    </div>
+    <div class="guide-card">
+      <h3>Small Panels &amp; Dispensers (§ 211.204-3)</h3>
+      <p>If individual package primary panel is &lt;= 50 x 38 mm, never shrink the label — affix a &gt;= 50 x 38 mm <strong>Tag</strong>. Bulk dispensers require both primary label and supporting info visibly affixed.</p>
+    </div>
+    <div class="guide-card">
+      <h3>Multi-Position Headbands (§ 211.204-1(b)(2))</h3>
+      <p>Primary label must state the <strong>worst-case (lowest) NRR</strong> and identify that position at top of Area B. Higher-NRR positions must be listed in <strong>bold type</strong> in § 211.204-4(a).</p>
+    </div>
+    <div class="guide-card">
+      <h3>Voluntary Lower NRR (§ 211.211(b))</h3>
+      <p>Manufacturers may state an integer NRR lower than computed to account for product and test-to-test variability, but NEVER higher than the § 211.207 computed integer.</p>
+    </div>
+    <div class="guide-card">
+      <h3>Six Supporting Elements (§ 211.204-4(a)–(f))</h3>
+      <p>(a) 9-band Mean/SD table, (b) verbatim 92 dBA example &amp; &lt;500 Hz caution, (c) production month/year or lot code, (d) improper-fit warning, (e) insertion instructions, (f) impulsive noise statement with italicized <em>continuous</em> and <em>impulsive</em>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card enterprise-card" aria-labelledby="enterprise-oem-heading">
+  <h2 id="enterprise-oem-heading" class="card-title">
+    Enterprise / OEM &gt;100-SKU &amp; Custom CFR Prepress
+    <span class="badge ok">Free Local Preview · No Account Required</span>
+  </h2>
+  <div class="enterprise-grid">
+    <div class="enterprise-pane">
+      <h3>Free Browser-Local Edition (Included Here)</h3>
+      <ul class="enterprise-list">
+        <li>Single-SKU US EPA 40 CFR Part 211 workbench &amp; exact § 211.207 9-frequency NRR math</li>
+        <li>Offline Batch CSV validator &amp; multi-page US Letter proof exporter (up to 100 SKUs per run)</li>
+        <li>Native DeviceCMYK PDF (1:1 Primary + § 211.204-4 Card + Proof), Vector SVG &amp; 300 DPI PNG</li>
+        <li>100% client-side zero-upload architecture (<span class="inline-code">CSP connect-src 'none'</span>)</li>
+      </ul>
+    </div>
+    <div class="enterprise-pane enterprise-pane-oem">
+      <h3>Enterprise / OEM &amp; Print-Shop Workflows (&gt;100 SKUs)</h3>
+      <ul class="enterprise-list">
+        <li>High-volume &gt;100-SKU ERP/PLM batch automation &amp; headless CLI DeviceCMYK PDF pipelines</li>
+        <li>Custom roll-label die-cut imposition, spot-ink/varnish layers &amp; OEM private-label specs</li>
+        <li>Air-gapped on-premise packaging studio bundles across multiple US/EU CFR label standards</li>
+        <li>Direct engineering scoping without online self-serve checkout (<span class="inline-code">salesEnabled: false</span>)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="chip-group mt-10">
+    <a class="btn btn-primary" href="../batch-csv/">Run Free 100-SKU Offline Batch CSV</a>
+    <a class="btn btn-dark" href="mailto:support@deepfundai.com?subject=NRRLabel%20Local%20Enterprise%20%2F%20OEM%20%3E100-SKU%20Custom%20CFR%20Prepress">Contact OEM Prepress Team (support@deepfundai.com)</a>
+  </div>
+  <p class="muted-txt mt-8">No payment links, subscriptions, or cloud uploads are active on this tool. All single-SKU and &lt;=100-SKU local prepress exports remain completely free.</p>
+</section>
+
+<section class="card suite-card" aria-labelledby="prepress-suite-heading">
+  <h2 id="prepress-suite-heading" class="card-title">
+    DeepFundAI Local Compliance Prepress Suite
+    <span class="muted-txt">Companion 100% Offline Regulatory Label Tools</span>
+  </h2>
+  <div class="suite-grid">
+    <a class="suite-item" href="https://hazlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>HazLabel Local</strong>
+        <span class="suite-reg">US OSHA HazCom 2024 · 29 CFR 1910.1200</span>
+      </div>
+      <p>GHS small-container hazard labels, pictograms &amp; offline batch CSV DeviceCMYK PDFs.</p>
+      <span class="suite-link-hint">hazlabel.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://fifra25b.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>FIFRA25b Local</strong>
+        <span class="suite-reg">US EPA · 40 CFR 152.25(f)</span>
+      </div>
+      <p>Minimum-risk pesticide active/inert ingredient compliance audit &amp; print-ready CMYK labels.</p>
+      <span class="suite-link-hint">fifra25b.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://clplabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>CLPLabel Local</strong>
+        <span class="suite-reg">EU CLP · Reg. (EC) 1272/2008</span>
+      </div>
+      <p>European chemical hazard labels, UFI Base-31 validation &amp; offline DeviceCMYK prepress.</p>
+      <span class="suite-link-hint">clplabel.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://druglabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>DrugLabel Local</strong>
+        <span class="suite-reg">US FDA · 21 CFR 201.66</span>
+      </div>
+      <p>OTC Drug Facts statutory hairline grids, typography gates &amp; print-ready CMYK PDFs.</p>
+      <span class="suite-link-hint">druglabel.deepfundai.com &#8599;</span>
+    </a>
+    <a class="suite-item" href="https://kwhlabel.deepfundai.com/" target="_blank" rel="noopener noreferrer">
+      <div class="suite-item-head">
+        <strong>KwhLabel Local</strong>
+        <span class="suite-reg">US FTC · 16 CFR Part 305</span>
+      </div>
+      <p>EnergyGuide &amp; Lighting Facts yellow/black CMYK vector labels &amp; batch CSV proof sheets.</p>
+      <span class="suite-link-hint">kwhlabel.deepfundai.com &#8599;</span>
+    </a>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>NRRLabel Local v1.0.1</strong> · 100% Browser-Local Zero-Upload Prepress (Zero Cookies, Strict CSP) · Native DeviceCMYK Vector PDF (1:1 Primary Label + § 211.204-4 Supporting Card + US Letter Proof), Vector SVG &amp; 300 DPI PNG</div>
+    <div class="footer-disclaimer">Regulatory Boundary Notice: Implements public-domain eCFR 40 CFR Part 211 Subpart A (§§ 211.104–211.106) &amp; Subpart B (§§ 211.204-1 to 211.207). Manufacturers and importers remain solely responsible for ANSI S3.19-1974 accredited laboratory testing, product/test-to-test variability under § 211.211(b), and compliance audit obligations under § 211.212.</div>
+  </footer>
+  <script type="module" src="../js/app-guide.mjs"></script>
+</body>
+</html>

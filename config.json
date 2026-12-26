@@ -1,0 +1,13 @@
+{
+  "appName": "NRRLabel Local",
+  "version": "1.0.1",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "US EPA 40 CFR Part 211 Subpart A (§§ 211.104-211.106) & Subpart B (§§ 211.204-1 to 211.204-4, 211.206-1, 211.206-2, 211.207)",
+    "ANSI S3.19-1974 9-Frequency (125-8000 Hz) Real-Ear Attenuation & Exact § 211.207 Figure 2 NRR Calculation (107.9 dB Constant, 3.0 dB Spectral Uncertainty, Half-Down .5 Rounding)",
+    "Native DeviceCMYK Vector Prepress PDF (1:1 Primary Label + § 211.204-4 Supporting Card + US Letter Proof), Vector SVG, 300 DPI PNG & Batch CSV (<= 100 SKUs)"
+  ],
+  "nonEpaNotice": "Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Not affiliated with or endorsed by the U.S. Environmental Protection Agency (EPA). Implements public-domain 40 CFR Part 211 Subpart A & B math and layout locally in your browser — does NOT replace ANSI S3.19-1974 accredited acoustic laboratory testing or §§ 211.210 / 211.212 compliance verification."
+}

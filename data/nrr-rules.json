@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.1",
+  "regulation": "US EPA 40 CFR Part 211 Subpart A (§§ 211.104-211.106) & Subpart B (§§ 211.204-1 to 211.207)",
+  "frequencies9Hz": [125, 250, 500, 1000, 2000, 3150, 4000, 6300, 8000],
+  "octaveBands7Hz": [125, 250, 500, 1000, 2000, 4000, 8000],
+  "step1PinkNoiseDb": [100, 100, 100, 100, 100, 100, 100],
+  "step2CWeightingDb": [-0.2, 0, 0, 0, -0.2, -0.8, -3.0],
+  "step3CWeightedLevelsDb": [99.8, 100.0, 100.0, 100.0, 99.8, 99.2, 97.0],
+  "step3ConstantDb": 107.9,
+  "step3ConstantTenths": 1079,
+  "step4AWeightingDb": [-16.1, -8.6, -3.2, 0, 1.2, 1.0, -1.1],
+  "step5UnprotectedADb": [83.9, 91.4, 96.8, 100.0, 101.2, 101.0, 98.9],
+  "spectralUncertaintyDb": 3.0,
+  "spectralUncertaintyTenths": 30,
+  "minLabelSizeMm": { "width": 50.0, "height": 38.0 },
+  "maxLabelSizeMm": { "width": 200.0, "height": 152.0 },
+  "sizePresets": [
+    { "id": "50x38", "label": "50.0 x 38.0 mm (Statutory Min · 1.97\" x 1.50\")", "widthMm": 50.0, "heightMm": 38.0 },
+    { "id": "60x45.6", "label": "60.0 x 45.6 mm (1.2x Retail Pack · 2.36\" x 1.80\")", "widthMm": 60.0, "heightMm": 45.6 },
+    { "id": "76.2x57.9", "label": "76.2 x 57.9 mm (3.0\" x 2.28\" Earmuff Box)", "widthMm": 76.2, "heightMm": 57.9 },
+    { "id": "100x76", "label": "100.0 x 76.0 mm (2.0x Bulk Dispenser)", "widthMm": 100.0, "heightMm": 76.0 },
+    { "id": "custom", "label": "Custom Dimensions (>= 50.0 x 38.0 mm)", "widthMm": 50.0, "heightMm": 38.0 }
+  ],
+  "minFontPtAtBase": {
+    "areaA": 8.0,
+    "areaBRating": 22.0,
+    "areaBDecibels": 5.0,
+    "areaABFooter": 4.0,
+    "areaC": 4.0,
+    "areaD": 2.0,
+    "areaE": 2.0,
+    "areaF": 2.0,
+    "areaH": 2.0
+  },
+  "colorPalettes": [
+    { "id": "classic_bw", "label": "Classic Black on White (K100 / Paper)", "fgCmyk": [0, 0, 0, 100], "bgCmyk": [0, 0, 0, 0] },
+    { "id": "safety_yellow", "label": "High-Vis Black on Safety Yellow (K100 / Y100)", "fgCmyk": [0, 0, 0, 100], "bgCmyk": [0, 8, 100, 0] },
+    { "id": "high_vis_orange", "label": "Black on Amber Gold (K100 / M28 Y100)", "fgCmyk": [0, 0, 0, 100], "bgCmyk": [0, 28, 100, 0] },
+    { "id": "custom_cmyk", "label": "Custom DeviceCMYK (>= 4.5:1 Contrast Gate)", "fgCmyk": [0, 0, 0, 100], "bgCmyk": [0, 0, 0, 0] }
+  ],
+  "minContrastRatio": 4.5,
+  "fieldLimits": {
+    "skuId": 32,
+    "manufacturerName": 48,
+    "manufacturerCityState": 38,
+    "modelId": 36,
+    "productionDateCode": 32,
+    "worstPositionName": 26,
+    "altPositionName": 26,
+    "insertionInstructions": 340
+  },
+  "statutoryVerbatim": {
+    "areaA": ["Noise", "Reduction", "Rating"],
+    "areaABFooter": "(WHEN USED AS DIRECTED)",
+    "areaC": [
+      "THE RANGE OF NOISE REDUCTION RATINGS",
+      "FOR EXISTING HEARING PROTECTORS",
+      "IS APPROXIMATELY 0 TO 30",
+      "(HIGHER NUMBERS DENOTE GREATER EFFECTIVENESS)"
+    ],
+    "areaF": ["Federal law prohibits", "removal of this label", "prior to purchase"],
+    "areaH": ["LABEL REQUIRED BY", "U.S. EPA REGULATION", "40 CFR Part 211, Subpart B"],
+    "sec204_4_b_lead": "The level of noise entering a person's ear, when hearing protector is worn as directed, is closely approximated by the difference between the A-weighted environmental noise level and the NRR.",
+    "sec204_4_b_caution": "For noise environments dominated by frequencies below 500 Hz the C-weighted environmental noise level should be used.",
+    "sec204_4_d": "Improper fit of this device will reduce its effectiveness in attenuating noise. Consult the enclosed instructions for proper fit",
+    "sec204_4_f_before1": "Although hearing protectors can be recommended for protection against the harmful effects of impulsive noise, the Noise Reduction Rating (NRR) is based on the attenuation of ",
+    "sec204_4_f_italic1": "continuous",
+    "sec204_4_f_mid": " noise and may not be an accurate indicator of the protection attainable against ",
+    "sec204_4_f_italic2": "impulsive",
+    "sec204_4_f_after2": " noise such as gunfire.",
+    "z2422Disclosure": "The mean attenuation and standard deviation values used to calculate the NRR are based on ANSI STD Z24.22-1957."
+  },
+  "misleadingApprovalPatterns": [
+    "\\b(?:u\\.?s\\.?[\\s\\-/_.]+)?(?:epa|osha|ansi|niosh|government|federal)[\\s\\-/_.]+(?:approved|certified|endorsed|recommended|verified|guaranteed|(?:official[\\s\\-/_.]+)?seal)\\b",
+    "\\b(?:approved|certified|endorsed|recommended|verified|guaranteed)[\\s\\-/_.]+by[\\s\\-/_.]+(?:the[\\s\\-/_.]+)?(?:u\\.?s\\.?[\\s\\-/_.]+)?(?:epa|osha|ansi|niosh|government|federal)\\b",
+    "\\b(?:epa|osha|ansi|niosh)[\\s\\-/_.]+(?:tested|compliant[\\s\\-/_.]+seal|official[\\s\\-/_.]+endorsement)\\b"
+  ]
+}
